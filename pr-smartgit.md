@@ -1,3 +1,26 @@
+# Links
+
+Hey @pgfeller, this might be beyond your current goals but if you'd like to learn a bit more about git, here are some hand-selected resources:
+
+**Basic Tutorials:**
+* https://www.learnenough.com/git-tutorial
+* https://rogerdudler.github.io/git-guide
+* https://atlassian.com/git/tutorials
+* https://www.kernel.org/pub/software/scm/git/docs/giteveryday.html
+* https://guides.github.com
+
+**Interesting Reads:**
+* http://alblue.bandlem.com/Tag/gtotw/
+* http://nvie.com/posts/a-successful-git-branching-model
+* http://blog.mojotech.com/mojotech-git-workflow/
+* http://scottchacon.com/2011/08/31/github-flow.html
+
+**Fun:**
+* https://github.com/Gazler/githug
+* https://i.got.nothing.to/code/on/git-repo:_the_utility_for_services
+
+# PR
+
 I found it very useful to use a GUI in the beginning. Many might argue that only by using the command line you will really understand the git internals but that's not what you are looking for in the beginning. I can recommend **GitKraken** as an easy to use and intuitive solution and my personal favorite is **SmartGit** (powerful, free, platform independent). I can not recommend the famous SourceTree as it will just throw the command line output at you and you'll have to figure out what's going on... in this case you are better off with the command line to begin with... But that is just my opinion!
 
 Example for what you did here, maybe it's useful to kickstart your crash course:
